@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Selamat Ulang Tahun Munaa</title>
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient(
+          to bottom,
+          #ffcccc,
+          #ff9999
+        ); /* Latar belakang gradien merah muda */
+        font-family: "Arial", sans-serif;
+        margin: 0;
+        overflow: hidden;
+      }
+      .message {
+        font-size: 3em;
+        color: #fff;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        animation: fadeIn 2s ease-in-out;
+        margin-bottom: 30px;
+        display: center;        
+      }
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+          transform: translateY(50px) scale(0.8);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+      /* Kue bolu di tengah, dengan jarak lebih ke bawah */
+      .cake {
+        width: 200px;
+        height: 150px;
+        position: relative;
+        animation: bounceIn 2s ease-in-out 1s both; /* Muncul setelah teks */
+        margin-top: 50px; /* Tambahan jarak ke bawah agar tidak menimpa teks */
+      }
+      .cake-base {
+        width: 100%;
+        height: 80px;
+        background: linear-gradient(
+          to top,
+          #8b4513,
+          #daa520
+        ); /* Warna coklat untuk lapisan bawah */
+        border-radius: 10px 10px 0 0;
+        position: absolute;
+        bottom: 0;
+      }
+      .cake-top {
+        width: 100%;
+        height: 70px;
+        background: linear-gradient(
+          to top,
+          #fff,
+          #f0f0f0
+        ); /* Warna putih untuk icing */
+        border-radius: 10px;
+        position: absolute;
+        top: 0;
+        box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      .candle {
+        width: 10px;
+        height: 40px;
+        background: #fff;
+        position: absolute;
+        top: -40px;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 5px 5px 0 0;
+      }
+      .flame {
+        width: 8px;
+        height: 15px;
+        background: #ff4500;
+        position: absolute;
+        top: -55px;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+        animation: flicker 1s ease-in-out infinite alternate;
+      }
+
+      .foto {
+        margin-top: 1rem;
+        display: inline-block;
+        padding: 1rem 3rem;
+        font-size: 1.4rem;
+        color: #fff;
+        background-color: var(--primary);
+        border-radius: 0.5rem;
+        box-shadow: 1px 1px 3px rgba(1, 1, 3, 0.5);
+        cursor: pointer;
+        text-decoration: none;
+        animation: fadeIn 2s ease-in-out;
+      }
+      @keyframes bounceIn {
+        0% {
+          opacity: 0;
+          transform: scale(0.3) translateY(100px);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.05) translateY(-10px);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1) translateY(0);
+        }
+      }
+      @keyframes flicker {
+        0% {
+          transform: translateX(-50%) scaleY(1);
+        }
+        100% {
+          transform: translateX(-50%) scaleY(1.2);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="message">Selamat Ulang Tahun <span>Munaa</span>!</div>
+    <!-- Kue bolu di tengah -->
+    <div class="cake">
+      <div class="cake-top"></div>
+      <div class="cake-base"></div>
+      <div class="candle"></div>
+      <div class="flame"></div>
+    </div>
+    <div>
+      <a href="foto.html" class="foto">klik di sini</a>
+    </div>
+  </body>
+</html>
+   
+
+   
